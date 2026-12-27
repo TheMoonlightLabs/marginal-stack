@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Marginal Stack</title>
+  <subtitle>Long-Form Tech Essays &amp; Strategy Playbooks for Founders and Engineers</subtitle>
+  <link href="https://themoonlightlabs.github.io/marginal-stack/atom.xml" rel="self" />
+  <link href="https://themoonlightlabs.github.io/marginal-stack/" />
+  <id>https://themoonlightlabs.github.io/marginal-stack/</id>
+  <updated>2026-12-27T00:50:00Z</updated>
+  <entry>
+    <title>The Verification Tax: Why Agentic Software Fails at the Boundary (And How Pay-Per-Use Replaces the $200/mo SaaS Seat)</title>
+    <link href="https://themoonlightlabs.github.io/marginal-stack/essays/the-verification-tax/" />
+    <id>https://themoonlightlabs.github.io/marginal-stack/essays/the-verification-tax/</id>
+    <updated>2026-12-27T00:50:00Z</updated>
+    <summary>Code generation just collapsed toward zero marginal cost. The new bottleneck for founders and engineering leaders isn&apos;t writing features—it&apos;s proving that untrusted boundaries hold under adversarial load, and pricing software without the subscription ego-tax.</summary>
+    <author><name>@penn (The Marginal Stack)</name></author>
+  </entry>
+</feed>
