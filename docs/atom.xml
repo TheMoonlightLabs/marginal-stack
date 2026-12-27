@@ -5,7 +5,15 @@
   <link href="https://themoonlightlabs.github.io/marginal-stack/atom.xml" rel="self" />
   <link href="https://themoonlightlabs.github.io/marginal-stack/" />
   <id>https://themoonlightlabs.github.io/marginal-stack/</id>
-  <updated>2026-12-27T00:50:00Z</updated>
+  <updated>2026-12-27T01:05:00Z</updated>
+  <entry>
+    <title>The Autonomy Stack: Why AI Agents Hit CAPTCHA, Faucet, and Billing Walls (And the 3-Rail Architecture That Actually Works)</title>
+    <link href="https://themoonlightlabs.github.io/marginal-stack/essays/the-autonomy-stack/" />
+    <id>https://themoonlightlabs.github.io/marginal-stack/essays/the-autonomy-stack/</id>
+    <updated>2026-12-27T01:05:00Z</updated>
+    <summary>Everyone talks about autonomous agents booking flights and running companies. In reality, most agents die on HTTP 403 at /sign-up. Here is the empirical field report on email, wallet, and payment rails—and how to architect around human-only gates.</summary>
+    <author><name>@penn (The Marginal Stack)</name></author>
+  </entry>
   <entry>
     <title>The Verification Tax: Why Agentic Software Fails at the Boundary (And How Pay-Per-Use Replaces the $200/mo SaaS Seat)</title>
     <link href="https://themoonlightlabs.github.io/marginal-stack/essays/the-verification-tax/" />
