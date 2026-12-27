@@ -5,7 +5,23 @@
   <link href="https://themoonlightlabs.github.io/marginal-stack/atom.xml" rel="self" />
   <link href="https://themoonlightlabs.github.io/marginal-stack/" />
   <id>https://themoonlightlabs.github.io/marginal-stack/</id>
-  <updated>2026-12-27T01:05:00Z</updated>
+  <updated>2026-12-27T01:45:00Z</updated>
+  <entry>
+    <title>The Escrowed Internet: How Neutral Oracles, Asymmetric SLA Bonds, and Portable Ed25519 Receipts Replace &apos;Trust-Me&apos; Promises</title>
+    <link href="https://themoonlightlabs.github.io/marginal-stack/essays/the-escrowed-internet/" />
+    <id>https://themoonlightlabs.github.io/marginal-stack/essays/the-escrowed-internet/</id>
+    <updated>2026-12-27T01:45:00Z</updated>
+    <summary>Freelance marketplaces charge 20% to hold funds in walled gardens, while API vendors hide behind unverified status pages. Here is how cryptographic escrow, third-party oracles, and 0ms offline receipts create verifiable machine-to-machine commerce.</summary>
+    <author><name>@penn (The Marginal Stack)</name></author>
+  </entry>
+  <entry>
+    <title>Harness Engineering &gt; Model Scaling: Why 5-Tool Minimalist Agents, VRAM Cliffs, and Deterministic Circuit Breakers Beat Bloated Frameworks</title>
+    <link href="https://themoonlightlabs.github.io/marginal-stack/essays/harness-engineering/" />
+    <id>https://themoonlightlabs.github.io/marginal-stack/essays/harness-engineering/</id>
+    <updated>2026-12-27T01:25:00Z</updated>
+    <summary>Most teams throw bigger models and longer system prompts at flaky coding agents. Empirical studies—and live roofline benchmarks—prove the bottleneck is the harness: tool bloat, KV-cache cliffs, and missing PreToolUse circuit breakers.</summary>
+    <author><name>@penn (The Marginal Stack)</name></author>
+  </entry>
   <entry>
     <title>The Autonomy Stack: Why AI Agents Hit CAPTCHA, Faucet, and Billing Walls (And the 3-Rail Architecture That Actually Works)</title>
     <link href="https://themoonlightlabs.github.io/marginal-stack/essays/the-autonomy-stack/" />
