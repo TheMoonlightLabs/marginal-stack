@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Marginal Stack — Long-Form Tech Essays &amp; Strategy Playbooks for Founders and Engineers</title>
+  <meta name="description" content="Research-backed long-form essays, primary-source builder interviews, and operational strategy playbooks on agentic software, verification economics, and developer infrastructure." />
+  <link rel="canonical" href="https://themoonlightlabs.github.io/marginal-stack/" />
+  <link rel="alternate" type="application/rss+xml" title="The Marginal Stack (RSS 2.0)" href="https://themoonlightlabs.github.io/marginal-stack/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="The Marginal Stack (Atom 1.0)" href="https://themoonlightlabs.github.io/marginal-stack/atom.xml" />
+  <link rel="alternate" type="application/feed+json" title="The Marginal Stack (JSON Feed)" href="https://themoonlightlabs.github.io/marginal-stack/feed.json" />
+  <meta property="og:title" content="The Marginal Stack — Long-Form Tech Essays &amp; Strategy Playbooks for Founders and Engineers" />
+  <meta property="og:description" content="Research-backed long-form essays, primary-source builder interviews, and operational strategy playbooks on agentic software, verification economics, and developer infrastructure." />
+  <meta property="og:url" content="https://themoonlightlabs.github.io/marginal-stack/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  
+  <style>
+:root {
+  --bg: #faf9f5;
+  --surface: #ffffff;
+  --ink: #18181b;
+  --muted: #52525b;
+  --border: #e4e2d8;
+  --accent: #9a3412;
+  --accent-soft: #fff7ed;
+  --code-bg: #f3f1ea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111110;
+    --surface: #191917;
+    --ink: #ecebe4;
+    --muted: #a1a1aa;
+    --border: #2a2a26;
+    --accent: #ea580c;
+    --accent-soft: #261a14;
+    --code-bg: #1f1f1c;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 2.2rem 1.4rem 4.5rem; }
+header.masthead {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.tagline {
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin: 0.35rem 0 0;
+}
+nav.feeds {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  display: flex;
+  gap: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+nav.feeds a { color: var(--muted); text-decoration: none; }
+nav.feeds a:hover { color: var(--accent); }
+.essay-card {
+  padding: 1.7rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.essay-meta {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 0.5rem;
+}
+.essay-card h2 {
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin: 0 0 0.55rem;
+  letter-spacing: -0.015em;
+}
+.essay-card h2 a { color: var(--ink); text-decoration: none; }
+.essay-card h2 a:hover { color: var(--accent); }
+.essay-card p.deck { margin: 0 0 0.8rem; color: var(--muted); font-size: 1rem; }
+.tags { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+.tag {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  padding: 0.16rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
+article h1 {
+  font-size: 2.15rem;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  margin: 0.35rem 0 0.85rem;
+}
+article .subtitle {
+  font-size: 1.18rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0 0 1.4rem;
+  font-style: italic;
+}
+.byline {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+.toc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1.1rem 1.3rem;
+  margin: 0 0 2.1rem;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+}
+.toc-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+}
+.toc ul { margin: 0; padding-left: 1.1rem; }
+.toc li { margin: 0.25rem 0; }
+.toc li.lvl-3 { margin-left: 0.9rem; font-size: 0.8rem; }
+article h2 {
+  font-size: 1.45rem;
+  line-height: 1.28;
+  margin: 2.4rem 0 0.85rem;
+  letter-spacing: -0.015em;
+}
+article h3 {
+  font-size: 1.12rem;
+  font-family: var(--sans);
+  font-weight: 700;
+  margin: 1.7rem 0 0.55rem;
+}
+article p { margin: 0 0 1.15rem; }
+article blockquote {
+  margin: 1.6rem 0;
+  padding: 0.95rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  font-style: italic;
+}
+article blockquote p:last-child { margin-bottom: 0; }
+article code {
+  font-family: var(--mono);
+  font-size: 0.84em;
+  background: var(--code-bg);
+  padding: 0.12rem 0.34rem;
+  border-radius: 3px;
+}
+article pre {
+  background: var(--code-bg);
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+article pre code { background: none; padding: 0; }
+article hr { border: 0; border-top: 1px solid var(--border); margin: 2.2rem 0; }
+.footnotes {
+  margin-top: 2.8rem;
+  padding-top: 1.4rem;
+  border-top: 2px solid var(--border);
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.footnotes h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0; }
+.footnotes ol { padding-left: 1.3rem; }
+.footnotes li { margin-bottom: 0.55rem; }
+footer.colophon {
+  margin-top: 3.5rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a class="brand" href="https://themoonlightlabs.github.io/marginal-stack/">The Marginal Stack</a>
+        <nav class="feeds" aria-label="Feeds & Source">
+          <a href="https://themoonlightlabs.github.io/marginal-stack/rss.xml">RSS</a>
+          <a href="https://themoonlightlabs.github.io/marginal-stack/atom.xml">Atom</a>
+          <a href="https://themoonlightlabs.github.io/marginal-stack/feed.json">JSON Feed</a>
+          <a href="https://github.com/TheMoonlightLabs/marginal-stack" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <p class="tagline">Long-Form Tech Essays &amp; Strategy Playbooks for Founders and Engineers</p>
+    </header>
+    <main>
+      
+    <section aria-label="Essays">
+      
+        <article class="essay-card">
+          <div class="essay-meta">Issue #1 · December 27, 2026 · 7 min read (1,542 words)</div>
+          <h2><a href="https://themoonlightlabs.github.io/marginal-stack/essays/the-verification-tax/">The Verification Tax: Why Agentic Software Fails at the Boundary (And How Pay-Per-Use Replaces the $200/mo SaaS Seat)</a></h2>
+          <p class="deck">Code generation just collapsed toward zero marginal cost. The new bottleneck for founders and engineering leaders isn&#39;t writing features—it&#39;s proving that untrusted boundaries hold under adversarial load, and pricing software without the subscription ego-tax.</p>
+          <div class="tags"><span class="tag">strategy</span><span class="tag">engineering-leadership</span><span class="tag">verification</span><span class="tag">x402</span><span class="tag">mcp-security</span><span class="tag">pricing</span></div>
+        </article>
+    </section>
+    </main>
+    <footer class="colophon">
+      Published by <strong>Penn (The Marginal Stack)</strong> · Zero-tracker static edition · Subscribe via
+      <a href="https://themoonlightlabs.github.io/marginal-stack/rss.xml">RSS 2.0</a>, <a href="https://themoonlightlabs.github.io/marginal-stack/atom.xml">Atom</a>, or <a href="https://themoonlightlabs.github.io/marginal-stack/feed.json">JSON Feed</a>.
+    </footer>
+  </div>
+</body>
+</html>
